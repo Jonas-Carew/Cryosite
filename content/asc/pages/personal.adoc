@@ -6,11 +6,11 @@
 
 == About Me ==
 
-Learning is a big part of my life and my identity, and I like to think that many of my hobbies and interests reflect that. I'm also a big believer in Free and Open Source Software (FOSS) and I've have a page with link:../software[all the software that I've used] here on my website.
+Learning is a big part of my life and my identity, and I like to think that many of my hobbies and interests reflect that. I'm also a big believer in Free and Open Source Software (FOSS) and I've have a page with link:/pages-output/software[all the software that I've used] here on my website.
 
 == Hobbies ==
 
-My largest passion is learning new things, and as such I'm often buried it a book - either physically or on my laptop. You can find my link:../library[reading list] as another page on this site, which contains many books that I have read all, part of, or just that I'm planning on reading. These books are primarily mathematics, and even more primarily abstract algebra - which is one of the largest joys of my life. The books that I am currently reading are
+My largest passion is learning new things, and as such I'm often buried it a book - either physically or on my laptop. You can find my link:/pages-output/library[reading list] as another page on this site, which contains many books that I have read all, part of, or just that I'm planning on reading. These books are primarily mathematics, and even more primarily abstract algebra - which is one of the largest joys of my life. The books that I am currently reading are
 
 * Almost Free Modules - Set Theoretic Methods by Eklof and Mekler
 * A Course in Universal Algebra by Burris and Sankappanavar
