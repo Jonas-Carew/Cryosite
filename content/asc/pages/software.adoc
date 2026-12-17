@@ -1,5 +1,5 @@
 {
-	:title		"Personal"
+	:title		"Software"
 	:page-index	-1
 	:navbar?	false
 }
