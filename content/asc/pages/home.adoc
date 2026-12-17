@@ -6,11 +6,21 @@
 	:navbar?	false
 }
 
-== Brief Introduction ==
+[cols="a,a"]
+|===
+|
+image::/img/headshot.jpg[A headshot of Jonas,300,align="center"]
 
+|
+[.text-center]
+== Brief Introduction ==
+[.text-left]
 I am an undergraduate student at link:https://oregonstate.edu[Oregon State Univeristy] completing a triple major in mathematics, computer science, and electrical and computer engineering. I'm primarily interested in abstract algebra, set theory, high performance computing, computer architecture, and other similar fields. I hope to pursue a PhD in mathematics after I graduate in the spring of 2027.
 
+[.text-left]
 I enjoy pushing myself to learn new things constantly, and as such I'm usually reading a textbook, working on a project, or both. I'm also a large proponent of free and open source software, and you can find many of the tools that I use on this website within the link:/pages-output/personal[personal] tab.
+
+|===
 
 == This Website ==
 
