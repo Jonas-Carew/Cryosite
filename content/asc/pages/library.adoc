@@ -8,7 +8,7 @@
 
 == My Reading ==
 
-My reading is separated into three sections: the reading that I do independently, the reading I do for my courses, and the papers that I've read for research. Many of the books that I've read independently and several more from my courses also have short summaries of my thoughts on them. Note that I also have not read many of the books to completion, as many that I have read for courses focus on specific chapters. If you are curious about any of these books and they aren't available at a local public library, please contact me, I am happy to help you locate an affordable source.
+My reading is separated into three sections: the reading that I do independently, the reading I do for my courses, and the papers that I've read for research. This list is sorted alphabetically, not by importance to me. Note that I also have not read many of the books to completion, but most of the books listed here I have read a substantial amount of. If you are curious about any of these books and they aren't available at a local public library, please contact me, I am happy to help you locate an affordable source.
 
 > Culture shouldn't exist only for those who can afford it.
 >
@@ -18,372 +18,64 @@ My reading is separated into three sections: the reading that I do independently
 
 === Independent Reading ===
 
-* {empty}
-+
---
-.*A Course in Universal Algebra by Burris and Sankappanavar*
-[%collapsible]
-====
-I am currently in the progress of reading this text, as it is the current focus of the algebra reading group which I host.
-
-This book focuses on introductory universal algebra, which is the study of algebraic objects and theories.
-====
---
-* {empty}
-+
---
-.*A First Course in Noncommutative Rings by Lam*
-[%collapsible]
-====
-I have read snippets of the book, as it was a recommended pre-reading for another book that I was looking at at some time.
-
-This book focuses on the basics of noncommutative ring theory, which are essential for studying anything further in the subject.
-====
---
-* {empty}
-+
---
-.*Almost Free Modules - Set Theoretic Methods by Eklof and Mekler*
-[%collapsible]
-====
-An intensive book, I am slowly working my way through reading this. I find the subjects within this book very interesting and am still deeply curious about the contents.
-
-This book focuses on more advanced abstract algebra, in particular, the intersections with set theory. These relate to high-cardinality algebraic structures such as (as the name implies) almost free modules.
-====
---
-* {empty}
-+
---
-.*Abelian Groups by Fuchs*
-[%collapsible]
-====
-I am currently reading this book off and on; it is a tough read but I find the topics of great interest.
-
-This book focuses on deeper topics related to abelian groups. In particular, lower level set-theory such as cardinalities are dealt with explicitly.
-====
---
-* {empty}
-+
---
-.*Algebra: Chapter 0 by Aluffi*
-[%collapsible]
-====
-I picked this book up over my winter break in 2025 to review my algebra before I took a class in module theory. I have read the first 7 or so chapters, and I plan to finish the book at some point.
-
-This book has stellar exposition, and I greatly recommend it to anyone aiming to learn algebra. It starts from the very top of group theory and works through each subject at a consistent pace. It contains brief categorical perspectives which allow the reader to explore deeper on their own.
-====
---
-* {empty}
-+
---
-.*Elements of Set Theory by Enderton*
-[%collapsible]
-====
-I found this book while trying to re-learn set theory, in particular, trying to have a better foundation of ordinals and cardinals. I have not read the entire book, but the snippets I have read seem good.
-
-This book covers much of foundational set theory and, from what I have read, seems like a very good introduction to the topic. It also deals slightly with more advanced topics like cofinality, which were good from my experience.
-====
---
-* {empty}
-+
---
-.*Set Theory by Jech*
-[%collapsible]
-====
-I have jumped around in this book, and I primarily got this book to read more on cofinality. I plan to read more in the near future.
-
-From what I have read so far, this book does a great job of treating set theory with the precision it needs, which has been helpful for learning more advanced topics.
-====
---
-* {empty}
-+
---
-.*Topoi, the Categorical Analysis of Logic by Goldblatt*
-[%collapsible]
-====
-I have read most of this book, but was unable to finish the final couple chapters due to time constraints.
-
-This book does a stellar job of teaching internal category theory and the internal logic of topoi, despite not talking about (usually very important) topics such as functors and adjunctions for a significant portion of the book.
-====
---
-
+* *A Course in Universal Algebra* by Burris and Sankappanavar
+* *A First Course in Noncommutative Rings* by Lam
+* *Abelian Groups* by Fuchs
+* *Algebra: Chapter 0* by Aluffi
+* *Almost Free Modules - Set Theoretic Methods* by Eklof and Mekler
+* *Elements of Set Theory* by Enderton
+* *Set Theory* by Jech
+* *Topoi, the Categorical Analysis of Logic* by Goldblatt
 
 === Course Reading ===
 
-* {empty}
-+
---
-.*Formal Languages and Automata by Linz and Rodger*
-[%collapsible]
-====
-The book for my first course in theory of computation, and I have read just over half of it. I may read more eventually, it is unsure.
-
-Of what I read, this book had well done exposition, although it was tailored to the computer scientist. Some of the more intensive proofs were left out, but nothing had a significant reliance on anything left unproven. I would highly recommend this book as an introduction to finite automata and turing machines.
-====
---
-* {empty}
-+
---
-.*Operating Systems: Three Easy Pieces by Arpaci-Dusseau and Arpaci-Dusseau*
-[%collapsible]
-====
-I got this book as a text for a course, but did not end up reading very much of it. It does seem like a good text, and so I might return to it in the future.
-
-This book focuses on the fundamentals of operating systems very thoroughly, and I've heard very good things about its exposition, although I have not read very much of it myself.
-====
---
-* {empty}
-+
---
-.*xv6: A Simple, Unix-like Teaching Operating System by Cox, Kaashoek, and Morris*
-[%collapsible]
-====
-I got this text for a course where we worked on a version of the xv6 operating system, so I have read snippets that were relevant at the time but no more.
-
-This book was good for the use of a course focusing on developing the xv6 operating system, but I did not read it contiguously, so I don't feel confident speaking to its merits otherwise.
-====
---
-* {empty}
-+
---
-.*Computer Architecture: A Quantitative Approach by Hennesy and Patterson*
-[%collapsible]
-====
-An absolute behemoth of a book, I surely have not read all of it. I have read a lot though, and many of the appendices, where much of the information lies.
-
-This book covers the topic of computer architecture in a very thorough fashion, with examples and history abound. Much of the content lies in the appendices, so do not miss them when you read this.
-====
---
-* {empty}
-+
---
-.*Digital Design and Computer Architecture by Harris and Harris*
-[%collapsible]
-====
-I got this boook for my first class in digital logic design, and it was well worth it. I read through much of the book during that time, and although I have not read much since then, it covers many more advanced topics.
-
-Slightly lower level than the other architecture books that I own, this book focuses on building up a computer from very basic transistors and logic gates. It gets into more advanced topics that I have not read as much about, but does not delve as deep into higher performance architectures as the books from Hennesy and Patterson.
-====
---
-* {empty}
-+
---
-.*Microelectronic Circuits by Sedra and Smith*
-[%collapsible]
-====
-A book for a more advanced class I took on circuit design, so (as I have a tendency to do with electrical engineering) I have barely read this.
-
-I have heard great reviews from trusted about this book, so I would highly recommend it if you are interested in the topics inside.
-====
---
-* {empty}
-+
---
-.*Introduction to Probability by Bertsekas and Tsitsiklis*
-[%collapsible]
-====
-I got this book for an engineering probability course that I took, but I never ended up reading it. I plan to learn more probability, so I may return to this book.
-
-As I haven't read any of this book, I can't speak to its content further than it being an introduction to very basic probability.
-====
---
-* {empty}
-+
---
-.*Computer Organization and Design by Hennesy and Patterson*
-[%collapsible]
-====
-I have not read as much of this book as the more advanced version by the same authors, but I have still read a good amount of the main content of this book.
-
-This book serves as a better introduction to computer architecture than its cousin, but covers fewer advanced topics. I would definitely recommend reading this book first if you are unfamiliar with the topics.
-====
---
-* {empty}
-+
---
-.*Circuit Analysis and Design by Ulaby, Maharbiz, and Furse*
-[%collapsible]
-====
-I got this book for one of my first courses in circuit design, but I only ever read snippets. I know most of the material now, so it is unlikely I will go back to this book.
-
-This covers DC and AC circuit analysis, including technqiues like Laplace and Fourier transforms. Presumably it is a good introduction to the topics.
-====
---
-* {empty}
-+
---
-.*Understanding Analysis by Abbott*
-[%collapsible]
-====
-I used this book for my undergraduate advanced calculus courses, although we did not cover all of the additional topics at the end of the book.
-
-I enjoyed the exposition in this book, and it served as a great introduction to the basics of analysis such as $\varepsilon$-$\delta$ proofs.
-====
---
-* {empty}
-+
---
-.*Linear Algebra Done Wrong by Treil*
-[%collapsible]
-====
-My first proof-based linear algebra class used this book, and although the class went a bit slow, I have now read through most of this book.
-
-I enjoyed the ordering of the material in this book, which is evidently the wrong way. I would highly recommend this as a first book for many topics in linear algebra.
-====
---
-* {empty}
-+
---
-.*Abstract Algebra by Judson*
-[%collapsible]
-====
-I have read nearly the entirety of this book.
-
-This book is a stellar introduction to basic topics in group, ring, and field theory, and its open source nature provides a great platform for new learners.
-====
---
-* {empty}
-+
---
-.*Real Analysis by Carothers*
-[%collapsible]
-====
-This was the required text for a course in analysis that I took, and without that course I would not have read this book.
-
-This book does a generally alright job at handling analysis, but has mistakes in some crucial places like the Arzela-Ascoli theorem.
-====
---
-* {empty}
-+
---
-.*Vector Calculus, Linear Algebra, and Differential Forms by Hubbard and Hubbard*
-[%collapsible]
-====
-This book was the text for a class on multivariable advanced calculus that I took, but the class did not follow the book particularly closely, and as such I have not read this book.
-
-I believe I have heard good things about this book, although I cannot speak to it myself.
-====
---
-* {empty}
-+
---
-.*Abstract Algebra by Dummit and Foote*
-[%collapsible]
-====
-I have read some of this book and I plan to read through its entirety at some point.
-
-A staple of graduate courses in abstract algebra, this book gives a detailed introduction to many of the important topics in algebra.
-====
---
-* {empty}
-+
---
-.*Measure, Integration, and Real Analysis by Axler*
-[%collapsible]
-====
-I have read the first three (or so) chapters of this book, and it would be good for me to read more of it at some point.
-
-This book does an okay job at exposition, but sometimes is missing details that could be important.
-====
---
-* {empty}
-+
---
-.*Topology by Munkres*
-[%collapsible]
-====
-This was my primary text for my first class in general topology and my first class in algebraic topology, and so I have read almost the entirety of the book, with a few exceptions throughout.
-
-Munkres' Topology is a spectacular book for a first course in topology, either at the late undergraduate or early graduate level. The exposition is well done and the majority of the theorems are well stated.
-====
---
-* {empty}
-+
---
-.*Complex Analysis by Stein and Shakarchi*
-[%collapsible]
-====
-I am currently in a course using this book as the primary text, so I am in the process of reading it.
-
-This book's expositions has been very well done from what I have read so far, but that is not very far.
-====
---
-* {empty}
-+
---
-.*Algebraic Topology by Hatcher*
-[%collapsible]
-====
-This book served as a secondary reading for my first class in algebraic topology, supplementing Munkres' Topology. As such, I have read the first chapter thoroughly, but have not read further into the chapters are homology and cohomology.
-
-This book uses certain conventions that I don't agree with, and many proofs are hand-waved away. Despite this, it still has good exposition and many theorems are stated very nicely, particularly the Van Kampen theorem.
-====
---
-* {empty}
-+
---
-.*Distributed Systems by Coulouris, Dollimore, Kindberg, and Blair*
-[%collapsible]
-====
-I got this book as a recommendation from a professor teaching a course on distributed systems
-
-This book focuses on the fundamentals of operating systems very thoroughly, and I've heard very good things about its exposition, although I have not read very much of it myself.
-====
---
-
+* *Abstract Algebra* by Dummit and Foote
+* *Abstract Algebra* by Judson
+* *Algebraic Topology* by Hatcher
+* *An Introduction to Homological Algebra* by Weibel
+* *An Introduction to Statistical Learning* by James, Witten, Hastie, and Tibshirani
+* *Complex Analysis* by Stein and Shakarchi
+* *Computer Architecture: A Quantitative Approach* by Hennesy and Patterson
+* *Computer Organization and Design* by Hennesy and Patterson
+* *Circuit Analysis and Design* by Ulaby, Maharbiz, and Furse
+* *Digital Design and Computer Architecture* by Harris and Harris
+* *Distributed Systems* by Coulouris, Dollimore, Kindberg, and Blair
+* *Formal Languages and Automata* by Linz and Rodger
+* *Fundamentals of Signals & Systems* by Boulet
+* *Handbook of Software Engineering Methods* by Letaw
+* *Introduction to Probability* by Bertsekas and Tsitsiklis
+* *Linear Algebra Done Wrong* by Treil
+* *Measure, Integration, and Real Analysis* by Axler
+* *Microelectronic Circuits* by Sedra and Smith
+* *Microwave and RF Design* by Steer
+* *Operating Systems: Three Easy Pieces* by Arpaci-Dusseau and Arpaci-Dusseau
+* *Probability: Theory and Examples* by Durrett
+* *Real Analysis* by Carothers
+* *Topology* by Munkres
+* *Understanding Analysis* by Abbott
+* *Vector Calculus, Linear Algebra, and Differential Forms* by Hubbard and Hubbard
+* *xv6: A Simple, Unix-like Teaching Operating System* by Cox, Kaashoek, and Morris
 
 === Papers ===
 
-=== Representation Theory ===
-
-* {empty}
-+
---
-.*Combinatorics and the Schur Algebra by Green*
-[%collapsible]
-====
-A paper I was given by a mentor for a direct reading program. We quickly switched to 'Schur-Weyl Duality' by Stevens, which was more aligned to our goals.
-====
---
-* {empty}
-+
---
-.*Schur-Weyl Duality by Stevens*
-[%collapsible]
-====
-A paper I am currently reading for a directed reading program I am in, it introduces you to representations of fgroups, and some important results about representations of finite groups and $S_n$ in particular. I have not yet finished reading this paper.
-====
---
-
 === High Performance Computing ===
 
-* {empty}
-+
---
-.*Buffets: An Efficient and Composable Storage Idiom for Explicit Decoupled Data Orchestration by Pellauer et al.*
-[%collapsible]
-====
-One of a couple papers that a professor gave to me for possible research. It covers an alternate storage method that allows for better and faster control called a buffet. It serves as a structure somewhere in between a scratchpad and a cache, helping with fast and precise memory accesses.
-====
---
-* {empty}
-+
---
-.*Isolating Functions at the Hardware Limit with Virtines by Wanninger et al.*
-[%collapsible]
-====
-One of a couple papers that a professor gave to me for possible research. It talks about using 'virtines', named to be virtual coroutines, a way of isolating certain function execution using very small but fast virtual machines.
-====
---
-* {empty}
-+
---
-.*PULSE: Accelerating Distributed Pointer-Traversals on Disaggregated Memory (Extended Version) by Tang et al.*
-[%collapsible]
-====
-One of a couple papers that a professor gave to me for possible research. These researchers constructed a hardware accelerator to do near-memory pointer traversals. It is meant to be easily integrable into current systems, allowing modern data structures with lots of pointer traversals to operate much faster.
-====
---
+* *Buffets: An Efficient and Composable Storage Idiom for Explicit Decoupled Data Orchestration* by Pellauer et al.
+* *Isolating Functions at the Hardware Limit with Virtines* by Wanninger et al.
+* *PULSE: Accelerating Distributed Pointer-Traversals on Disaggregated Memory (Extended Version)* by Tang et al.
 
+=== Representation Theory ===
 
+* *Combinatorics and the Schur Algebra* by Green
+* *Hecke-Hopf Algebras* by Berenstein and Kazhdan
+* *On Blocks of Deligne's Category $\underline{\text{Rep}}(S_t)$* by Comes and Ostrik
+* *Schur-Weyl Duality* by Stevens
+
+=== Tempotal Logic ===
+
+* *Fly-by-Logic: Control of Multi-Drone Fleets with Temporal Logic Objectives* by Pant et al.
+* *Partial Order Trace Analyzer (POTA) for Distributed Programs* by Sen and Garg
+* *RTAMT - Runtime Robustness Monitors with Application to CPS and Robotics* by Yamaguchi, Hoxha, and Dejan Nickovic
+* *Robust Online Monitoring of Signal Temporal Logic* by Deshmukh et al.
+* *Runtime Verification of Timed LTL using Disjunctive Normalized Equation Systems* by Kristoffersen, Pedersen, and Andersen
 
