@@ -203,9 +203,8 @@ body {
 	margin-top: 50px;
 }
 
-.webring {
-	display: flex;
-	justify-content: space-between;
+.webring p {
+    margin: 4% 0;
 }
 
 footer {

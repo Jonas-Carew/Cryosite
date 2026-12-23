@@ -24,6 +24,7 @@ My reading is separated into three sections: the reading that I do independently
 * *Algebra: Chapter 0* by Aluffi
 * *Almost Free Modules - Set Theoretic Methods* by Eklof and Mekler
 * *Elements of Set Theory* by Enderton
+* *Representation Theory* by Fulton and Harris
 * *Set Theory* by Jech
 * *Topoi, the Categorical Analysis of Logic* by Goldblatt
 

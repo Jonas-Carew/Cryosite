@@ -12,9 +12,9 @@ Learning is a big part of my life and my identity, and I like to think that many
 
 My largest passion is learning new things, and as such I'm often buried it a book - either physically or on my laptop. You can find my link:/pages-output/library[reading list] as another page on this site, which contains many books that I have read all, part of, or just that I'm planning on reading. These books are primarily mathematics, and even more primarily abstract algebra - which is one of the largest joys of my life. The books that I am currently reading are
 
-* Almost Free Modules - Set Theoretic Methods by Eklof and Mekler
-* A Course in Universal Algebra by Burris and Sankappanavar
-* Lattices and Ordered Algebraic Structures by Blyth
+* *Representation Theory* by Fulton and Harris
+* *A First Course in Noncommutative Rings* by Lam
+* *Almost Free Modules - Set Theoretic Methods* by Eklof and Mekler
 
 I also read a lot of fantasy and science fiction in my younger years, and I still occasionally read philosophy and politics, as they are incredibly rich subjects with unending literature both from professionals and amateurs. (I encourage you to read more magazines!)
 
@@ -27,6 +27,21 @@ I also take a lot of pride in the software on my computer, and not only can you 
 * link:https://github.com/Jonas-Carew/Cryosite[This website, which is completely open source]
 
 Apart from these, I'm often skateboarding around given it's not too rainy, and I also play videogames on occasion (much less than I used too though). I also will happily dive into any interest-of-the-week, as I love exploring new topics, whether academic or otherwise.
+
+== Webring ==
+
+I am part of the Dam webring, a ring of websites made by students and alumni from Oregon State University. You can navigate the webring below.
+
+[cols="a,a", role="center webring", width=99%]
+|===
+|
+[.text-center]
+link:https://dam-ring.pdx.land/next?referer=jonascarew.com[&laquo; Previous]
+
+|
+[.text-center]
+link:https://dam-ring.pdx.land/next?referer=jonascarew.com[Next &raquo;]
+|===
 
 
 
