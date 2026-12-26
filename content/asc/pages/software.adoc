@@ -6,7 +6,7 @@
 
 == How I Setup ==
 
-My laptop is running link:https://bedrocklinux.org/[Bedrock Linux], a meta-ditribution of Linux. It is currently hijacking link:https://fedoraproject.org/[Fedora], but I also have strata for link:https://artixlinux.org/[Artix] and link:https://www.gentoo.org/[Gentoo]. I generally use link:https://wiki.gentoo.org/wiki/Project:OpenRC[OpenRC] as my init system which starts Artix as my primary strata, but I also have link:https://systemd.io/[systemd] which starts up Fedora with a link:https://kde.org/[KDE] desktop. Bedrock allows me to use Pacman, DNF, and Portage using the wonderful pmm, but I do also occasionally get software from the mighty link:https://aur.archlinux.org/[AUR], and to do so I use link:https://github.com/Morganamilo/paru[Paru]. The rest of my software is in the list below.
+My laptop is running link:https://bedrocklinux.org/[Bedrock Linux], a meta-ditribution of Linux. It is currently hijacking link:https://fedoraproject.org/[Fedora], but I also have strata for link:https://artixlinux.org/[Artix] and link:https://www.gentoo.org/[Gentoo]. I generally use link:https://wiki.gentoo.org/wiki/Project:OpenRC[OpenRC] as my init system which starts Artix as my primary strata, but I also have link:https://systemd.io/[systemd] which starts up Fedora with a link:https://kde.org/[KDE] desktop. Bedrock allows me to use Pacman, DNF, and Portage using the wonderful package manager pmm, but I do also occasionally get software from the mighty link:https://aur.archlinux.org/[AUR], and to do so I use link:https://github.com/Morganamilo/paru[Paru]. The rest of my software is in the list below.
 
 Before starting the big list, note that you can find all of my dot files in link:https://github.com/Jonas-Carew/Dots[this repo] on my github.
 
@@ -15,14 +15,17 @@ Before starting the big list, note that you can find all of my dot files in link
 * For a lightning round of my desktop utilites:
 ** I use link:https://github.com/philj56/tofi[Tofi] to as my app launcher. Tofi is fast and works well with waybar, I don't have much more to say on it.
 ** I use link:https://codeberg.org/LGFae/awww[awww] to manage my wallpaper, although I don't do anything fancy with it.
-** I use link:https://github.com/Alexays/Waybar[Waybar] with an almost-deault configuration to display all my statuses. I plan to update the look eventually, but have not done so yet.
+** I use link:https://github.com/Alexays/Waybar[Waybar] with a bit of styling as a heads up display.
 ** I use link:https://github.com/swaywm/swayidle[swayidle] and link:https://github.com/swaywm/swaylock[swaylock] to manage autolocking on my laptop.
+** link:https://espanso.org/[Espanso] allows me to specify text to replace (e.g. `:date` gets turned into the current date).
 
 * For browsing, I primarily use link:https://www.waterfox.com/[Waterfox], a fork of firefox. Waterfox offers increased privacy compared to Firefox, while not breaking as much functionality as browsers like LibreWolf. I also use link:https://brave.com/[Brave] on my phone for certain tasks Waterfox is less suited for, but I prefer to stay out of the Chromium ecosystem.
 
-* link:https://hexchat.github.io/[HexChat] is my IRC client, and it works very well for all of my uses.
+* My personal email is managed through link:https://proton.me/mail[Proton Mail], a more secure general-use email client. Proton makes an entire suite of apps, but this is the only one I use regularly.
 
-* I use link:https://contour-terminal.org/[Contour] as my main terminal emulator, but I used link:https://wezterm.org/[WezTerm] for a long time as well. WezTerm was reliable and quick and can also do multiplexing, but I switched away since it had some configuration issues and issues with window decorations on River-based window managers. Contour has been a fast and reliable terminal emulator, although it does not do any multiplexing. Instead, I use link:https://www.tmux.info/[tmux], the most well-known multiplexer, which performs very well.
+* I currently host all of my code using link:https://github.com/[GitHub], but I do plan to make the switch to link:https://codeberg.org/[Codeberg] sometime in the future.
+
+* I use link:https://contour-terminal.org/[Contour] as my main terminal emulator, but I used link:https://wezterm.org/[WezTerm] for a long time as well. WezTerm was reliable and quick and can also do multiplexing, but I switched away since it had some configuration issues and issues with window decorations on River-based window managers. Contour has been a fast and reliable terminal emulator, although it does not do any multiplexing. Instead, I use link:https://www.tmux.info/[tmux], the most well-known multiplexer, which performs very well and is very configurable.
 
 ** I use link:https://www.gnu.org/software/bash/[Bash] to run most of my scripts, but I primarily use link:https://fishshell.com/[fish] for my day-to-day interactions. fish has many great features that I would recommend checking out for yourself, and scripting is dead easy.
 
@@ -38,11 +41,12 @@ Before starting the big list, note that you can find all of my dot files in link
 
 ** I use link:https://gitlab.freedesktop.org/emersion/grim[grim], link:https://github.com/emersion/slurp[slurp], and link:https://github.com/jtheoof/swappy[swappy] to power a custom screenshot script that you can find in my dot files.
 
-* Being a mathematician, I do a lot of typesetting. link:https://www.latex-project.org/[$\LaTeX$] is the standard for this, I when I do use it I usually use link:https://www.overleaf.com/[Overleaf] as my compiler. I have also used link:https://typst.app/home[Typst] extensively, and I think it has both benefits and downsides, particularly things like matrices and figures I find easier, but I dislike the departure from backslashes. I use the two tools interchangably, whenever they fit my usecase.
+* Being a mathematician, I do a lot of typesetting. link:https://www.latex-project.org/[$\LaTeX$] is the standard for this, when I do use it I usually use link:https://www.overleaf.com/[Overleaf] as my compiler. I have also used link:https://typst.app/home[Typst] extensively, and I think it has both benefits and downsides, particularly things like matrices and figures I find easier, but I dislike the departure from backslashes. I use the two tools interchangably, whenever they fit my usecase. I primarily use these tools online, although I have used link:https://texpile.com/[Texpile] to edit $\LaTeX$ and Typst locally.
 
-* My personal email is managed through link:https://proton.me/mail[Proton Mail], a more secure general-use email client. Proton makes an entire suite of apps, but this is the only one I use regularly.
-
-* I currently host all of my code using link:https://github.com/[GitHub], but I do plan to make the switch to link:https://codeberg.org/[Codeberg] sometime in the future.
+* For some of my lesser used tools:
+** link:https://hexchat.github.io/[HexChat] is my IRC client, and it works very well for all of my uses.
+** link:https://www.rssguard.com/[RSSGuard] is how I read my RSS feeds, although I don't subscribe to very much.
+** link:https://gmi.skyjake.fi/lagrange/[Lagrange] is how I browse in other internet protocols like Gemini and Gopher.
 
 
 
